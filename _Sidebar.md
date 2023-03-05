@@ -1,4 +1,4 @@
-Home
-Configuration
-Technology
-Hints
+* Home
+* Configuration
+* Technology
+* Hints
