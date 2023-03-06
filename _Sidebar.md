@@ -2,4 +2,4 @@
 * [Planing](https://github.com/timpandrews/garage/wiki/Planning)
 * [Configuration](https://github.com/timpandrews/garage/wiki/Configuration)
 * [Technology](https://github.com/timpandrews/garage/wiki/Technology)
-* [Hints](https://github.com/timpandrews/garage/wiki/Hints)
+* [Hints & How Tos](https://github.com/timpandrews/garage/wiki/Hints)
