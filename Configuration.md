@@ -1,1 +1,1 @@
-## Configuration 
+## Configuration, Settings, Etc.
