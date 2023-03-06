@@ -1,1 +1,1 @@
-## Hints, Help, Etc.
+## Hints & How-Tos
