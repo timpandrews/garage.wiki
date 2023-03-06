@@ -1,5 +1,5 @@
 ## Configuration, Settings, Etc.
 
-Fields
-Kudos
+* Fields
+* Kudos
 
