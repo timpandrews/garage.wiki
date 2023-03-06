@@ -3,7 +3,7 @@
 * [Planning](https://github.com/timpandrews/garage/wiki/Planning)
 * [Configuration, Settings, Etc.](https://github.com/timpandrews/garage/wiki/Configuration)
 * [Technology Used](https://github.com/timpandrews/garage/wiki/Technology)
-* [Hints, Help, Etc.](https://github.com/timpandrews/garage/wiki/Hints)
+* [Hints & How Tos](https://github.com/timpandrews/garage/wiki/Hints)
 
 
 
