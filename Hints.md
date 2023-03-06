@@ -8,6 +8,12 @@
 
 ***
 
+**How Tos**
+
+[Seed Data](https://github.com/timpandrews/garage/wiki/seed_data)
+
+***
+
 **General Stuff**
 
 [Django Project Steps (Tim Andrews)](https://gist.github.com/timpandrews/0d71f20eaaef05cd73b36ba70b4c3093)
