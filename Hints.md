@@ -6,6 +6,8 @@
 
 [Query Postgres JSON Field](https://gdevops.gitlab.io/tuto_django/documentation/meta_postgresql/django.contrib.postgres/fields/json_field/json_field.html)
 
+[Django - CKEditor Tutorial](https://samulinatri.com/blog/django-ckeditor-codesnippet-highlightjs-youtube/)
+
 ***
 
 **How Tos**
