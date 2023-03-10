@@ -8,6 +8,7 @@
 
 [CKeditor](https://ckeditor.com/docs/)
 
+[FitDecode](https://pypi.org/project/fitdecode/)
 
 ***
 ### FIT
