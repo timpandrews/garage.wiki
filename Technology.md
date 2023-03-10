@@ -7,3 +7,14 @@
 [Django CKEditor](https://django-ckeditor.readthedocs.io/en/latest/#)
 
 [CKeditor](https://ckeditor.com/docs/)
+
+
+***
+### FIT
+
+[Fit File Viewer](https://www.fitfileviewer.com/)
+
+[Parsing fitness tracker data with Python](https://towardsdatascience.com/parsing-fitness-tracker-data-with-python-a59e7dc17418)
+
+[Fit File Tools](https://www.fitfiletools.com/#/top)
+
