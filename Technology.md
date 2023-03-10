@@ -14,7 +14,10 @@
 
 [Fit File Viewer](https://www.fitfileviewer.com/)
 
-[Parsing fitness tracker data with Python](https://towardsdatascience.com/parsing-fitness-tracker-data-with-python-a59e7dc17418)
+[Parsing fitness tracker data with Python](https://towardsdatascience.com/parsing-fitness-tracker-data-with-python-a59e7dc17418) --
+[Git Repo](https://github.com/bunburya/fitness_tracker_data_parsing)
 
 [Fit File Tools](https://www.fitfiletools.com/#/top)
+
+
 
