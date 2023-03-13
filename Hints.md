@@ -25,3 +25,14 @@
 [Classy Class-Based Views (cheatsheet) ](https://ccbv.co.uk/)
 
 [git - the simple guide - no deep shit](https://rogerdudler.github.io/git-guide/)
+
+***
+
+**FIT Files**
+
+[Fit File Viewer](https://www.fitfileviewer.com/)
+
+[Parsing fitness tracker data with Python](https://towardsdatascience.com/parsing-fitness-tracker-data-with-python-a59e7dc17418) --
+[Git Repo](https://github.com/bunburya/fitness_tracker_data_parsing)
+
+[Fit File Tools](https://www.fitfiletools.com/#/top)
