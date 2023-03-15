@@ -2,3 +2,4 @@
 `$ doctl compute ssh garage1`
 
 [Setting up Django with Postgres, Nginx, and Gunicorn on Ubuntu 22.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-22-04)
+[UDEMY - Python Django Dev to Deployment](https://www.udemy.com/course/python-django-dev-to-deployment/learn/lecture/12056508#overview)
