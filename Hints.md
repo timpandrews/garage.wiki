@@ -1,5 +1,10 @@
 ## Hints & How-Tos
 
+**DigitalOcean**
+
+[Things I need to know](digitalocean)
+
+
 **Project Specific Stuff**
 
 [Django/PostgreSQL support for json date](https://pganalyze.com/blog/postgres-jsonb-django-python)
