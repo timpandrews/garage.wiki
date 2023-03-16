@@ -4,6 +4,7 @@
 4. Stop server & close pgadmin so no one is using the db and it can be dropped
 5. `# DROP DATABASE garage;`
 6. Create empty db:  `# CREATE DATABASE garage;`
-7. Exit psql: `# \q`
-8. `$ python manage.py migrate`
-9. `$ python manage.py loaddata seed_data.json`
+7. Grant user rights to db:  # GRANT ALL PRIVILEGES ON DATABASE dbname TO username;
+8. Exit psql: `# \q`
+9. `$ python manage.py migrate`
+10. `$ python manage.py loaddata seed_data.json`
