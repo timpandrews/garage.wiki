@@ -23,6 +23,6 @@ _Logs_
 _Config Files_  
 `$ sudo nano /etc/systemd/system/gunicorn.socket`  
 `$ sudo nano /etc/systemd/system/gunicorn.service`  
-`$ sudo nano /etc/nginx/sites-available/myproject`  
+`$ sudo nano /etc/nginx/sites-available/rocket`  
 
 
