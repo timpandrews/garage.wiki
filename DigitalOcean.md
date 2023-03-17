@@ -24,6 +24,6 @@ _Config Files_
 `$ sudo nano /etc/systemd/system/gunicorn.socket`  
 `$ sudo nano /etc/systemd/system/gunicorn.service`  
 `$ sudo nano /etc/nginx/sites-available/garage`  
-'$ sudo nano /etc/nginx/nginx.conf'  
+`$ sudo nano /etc/nginx/nginx.conf`   
 
 
