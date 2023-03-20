@@ -12,6 +12,8 @@
 
 [pipreqs](https://pypi.org/project/pipreqs/)
 
+[Django-Auto-Logout](https://pypi.org/project/django-auto-logout/) | [github](https://github.com/bugov/django-auto-logout)
+
 
 
 
