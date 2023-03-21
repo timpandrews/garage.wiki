@@ -14,6 +14,8 @@
 
 [Django-Auto-Logout](https://pypi.org/project/django-auto-logout/) | [github](https://github.com/bugov/django-auto-logout)
 
+[Django-admin-honeypot-2](https://pypi.org/project/django-admin-honeypot-2/)
+
 
 
 
