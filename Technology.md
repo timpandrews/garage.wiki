@@ -18,7 +18,3 @@
 
 [Django-Seed](https://pypi.org/project/django-seed/)  
 [Faker](https://pypi.org/project/Faker/)
-
-
-
-
