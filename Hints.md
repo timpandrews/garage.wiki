@@ -4,6 +4,8 @@
 
 **Tests**:  [Things I need to know](tests)
 
+**Seeding DB**:  [Things I need to know](seeding_db)
+
 **Project Specific Stuff**
 
   [Django/PostgreSQL support for json date](https://pganalyze.com/blog/postgres-jsonb-django-python)
