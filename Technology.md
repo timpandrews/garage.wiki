@@ -16,5 +16,7 @@
 
 [Django-admin-honeypot-updated-2021 1.2.0](https://pypi.org/project/django-admin-honeypot-updated-2021/)
 
+[Django-admin-env-notice](https://pypi.org/project/django-admin-env-notice/)
+
 [Django-Seed](https://pypi.org/project/django-seed/)  
 [Faker](https://pypi.org/project/Faker/)
