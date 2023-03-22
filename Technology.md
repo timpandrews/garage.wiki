@@ -20,3 +20,5 @@
 
 [Django-Seed](https://pypi.org/project/django-seed/)  
 [Faker](https://pypi.org/project/Faker/)
+
+[Django-admin-env-notice](https://pypi.org/project/django-admin-env-notice/)  
