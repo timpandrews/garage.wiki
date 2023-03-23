@@ -10,6 +10,6 @@
 `$ python manage.py migrate`  
 
 **Review .env & .env_template Files**  
-`$ cd core`
-`$ sudo nano .env`
+`$ cd core`  
+`$ sudo nano .env`  
 
