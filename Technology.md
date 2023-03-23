@@ -23,4 +23,4 @@
 
 [Django-admin-env-notice](https://pypi.org/project/django-admin-env-notice/)  
 
-[Django-Hijack](https://pypi.org/project/django-hijack/)
+[Django-Hijack](https://pypi.org/project/django-hijack/) [Read the Docs](https://django-hijack.readthedocs.io/en/stable/)
