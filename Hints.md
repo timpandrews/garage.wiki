@@ -1,5 +1,7 @@
 ## Hints & How-Tos
 
+**Publishing to Production ** [Things I nned to know](publishing_to_production)
+
 **DigitalOcean**:  [Things I need to know](digitalocean)
 
 **Tests**:  [Things I need to know](tests)
