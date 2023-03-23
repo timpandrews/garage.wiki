@@ -22,3 +22,5 @@
 [Faker](https://pypi.org/project/Faker/)
 
 [Django-admin-env-notice](https://pypi.org/project/django-admin-env-notice/)  
+
+[Django-Hijack](https://pypi.org/project/django-hijack/)
