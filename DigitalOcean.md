@@ -12,8 +12,12 @@
 
 `$ sudo systemctl daemon-reload`  
 `$ sudo systemctl restart gunicorn`  
-
 `$ sudo systemctl restart nginx`
+
+`$ sudo systemctl daemon-reload; sudo systemctl restart gunicorn; sudo systemctl restart nginx`
+
+_Changes to requirements.txt_  
+`$ pip install -r requirements.txt`
 
 _Logs_  
 `$ sudo journalctl -u gunicorn.socket`  
