@@ -9,3 +9,7 @@
 `$ python manage.py makemigrations`  
 `$ python manage.py migrate`  
 
+**Review .env & .env_template Files**  
+`$ cd core`
+`$ sudo nano .env`
+
