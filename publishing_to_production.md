@@ -1,6 +1,7 @@
 **Git**    
 `$ git checkout Prod`  
 `$ git pull`  
+ `$ git status`   
 
 **Update Requirements**  
 `$ pip install -r requirements.txt`
