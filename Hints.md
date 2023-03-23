@@ -1,6 +1,6 @@
 ## Hints & How-Tos
 
-**Publishing to Production** [Things I nned to know](publishing_to_production)
+**Publishing to Production**: [Things I nned to know](publishing_to_production)
 
 **DigitalOcean**:  [Things I need to know](digitalocean)
 
