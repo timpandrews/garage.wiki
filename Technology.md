@@ -1,5 +1,7 @@
 ## Technology Used
 
+[Django-Environ](https://pypi.org/project/django-environ/) | [ReadTheDocs](https://django-environ.readthedocs.io/en/latest/index.html)
+
 [Django-Bootstrap-v5](https://django-bootstrap-v5.readthedocs.io/en/latest/index.html)
 
 [Django-Bootstrap-Datepicker-Plus](https://django-bootstrap-datepicker-plus.readthedocs.io/en/latest/index.html)
