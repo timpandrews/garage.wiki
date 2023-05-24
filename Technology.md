@@ -26,3 +26,7 @@
 [Django-admin-env-notice](https://pypi.org/project/django-admin-env-notice/)  
 
 [Django-Hijack](https://pypi.org/project/django-hijack/) | [Read the Docs](https://django-hijack.readthedocs.io/en/stable/)
+
+[Folium](https://pypi.org/project/folium/) | [Folium Docs](https://python-visualization.github.io/folium/)
+
+[HTMX](https://htmx.org/docs/) | [django-htmx](https://pypi.org/project/django-htmx/) | [Read the Docs - django htmx](https://django-htmx.readthedocs.io/en/latest/)
