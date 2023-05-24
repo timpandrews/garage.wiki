@@ -21,6 +21,9 @@ _Changes to requirements.txt_
 
 _Logs_  
 `$ sudo journalctl -u gunicorn.socket`  
+`$ sudo journalctl -n 100 -u gunicorn -f`  
+     _Where -n indicates the number of lines you'd like to see from the tail of the log, and -f specifies that you'd like to follow the log as it changes._
+
 `$ sudo tail -F /var/log/nginx/error.log`   
 `$ sudo tail -F /var/log/nginx/access.log`  
 
