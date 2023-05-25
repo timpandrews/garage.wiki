@@ -34,6 +34,10 @@
 
   [git - the simple guide - no deep shit](https://rogerdudler.github.io/git-guide/)
 
+  [Better performance by optimizing Gunicorn config](https://medium.com/building-the-system/gunicorn-3-means-of-concurrency-efbb547674b7)
+
+  [How to store dates and times in PostgreSQL](https://medium.com/building-the-system/how-to-store-dates-and-times-in-postgresql-269bda8d6403)
+
 ***
 
 **FIT Files**
