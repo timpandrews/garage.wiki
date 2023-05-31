@@ -5,4 +5,3 @@
 * [Hints & How Tos](https://github.com/timpandrews/garage/wiki/Hints)
 
 
-[HTMX](https://htmx.org/)
