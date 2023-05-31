@@ -1,7 +1,8 @@
 * [Home](https://github.com/timpandrews/garage/wiki)
-* [Planing](https://github.com/timpandrews/garage/wiki/Planning)
-* [Configuration](https://github.com/timpandrews/garage/wiki/Configuration)
-* [Technology](https://github.com/timpandrews/garage/wiki/Technology)
+* [Planning](https://github.com/timpandrews/garage/wiki/Planning)
+* [Configuration, Settings, Etc.](https://github.com/timpandrews/garage/wiki/Configuration)
+* [Technology Used - App](https://github.com/timpandrews/garage/wiki/Technology)
+* [Technology Used - Server](https://github.com/timpandrews/garage/wiki/ServerTechnology)
 * [Hints & How Tos](https://github.com/timpandrews/garage/wiki/Hints)
 
 
