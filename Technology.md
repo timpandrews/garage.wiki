@@ -1,6 +1,20 @@
-## Technology Used
+# Technology Used
+
+### Admin & Security Tools
 
 [Django-Environ](https://pypi.org/project/django-environ/) | [ReadTheDocs](https://django-environ.readthedocs.io/en/latest/index.html)
+
+[pipreqs](https://pypi.org/project/pipreqs/)
+
+[Django-Hijack](https://pypi.org/project/django-hijack/) | [Read the Docs](https://django-hijack.readthedocs.io/en/stable/)
+
+[Django-admin-honeypot-updated-2021 1.2.0](https://pypi.org/project/django-admin-honeypot-updated-2021/)
+
+[Django-admin-env-notice](https://pypi.org/project/django-admin-env-notice/)
+
+[Django-admin-env-notice](https://pypi.org/project/django-admin-env-notice/)  
+
+### UI/UX/Frontend Tools
 
 [Django-Bootstrap-v5](https://django-bootstrap-v5.readthedocs.io/en/latest/index.html)
 
@@ -10,25 +24,34 @@
 
 [CKeditor](https://ckeditor.com/docs/)
 
-[FitDecode](https://pypi.org/project/fitdecode/) | [ReadTheDocs](https://fitdecode.readthedocs.io/en/latest/)
-
-[pipreqs](https://pypi.org/project/pipreqs/)
-
 [Django-Auto-Logout](https://pypi.org/project/django-auto-logout/) | [github](https://github.com/bugov/django-auto-logout)
 
-[Django-admin-honeypot-updated-2021 1.2.0](https://pypi.org/project/django-admin-honeypot-updated-2021/)
+[HTMX](https://htmx.org/docs/) | [django-htmx](https://pypi.org/project/django-htmx/) | [Read the Docs - django htmx](https://django-htmx.readthedocs.io/en/latest/)
 
-[Django-admin-env-notice](https://pypi.org/project/django-admin-env-notice/)
+### Cycling Related Tools
 
-[Django-Seed](https://pypi.org/project/django-seed/)  
-[Faker](https://pypi.org/project/Faker/)
+[FitDecode](https://pypi.org/project/fitdecode/) | [ReadTheDocs](https://fitdecode.readthedocs.io/en/latest/)
 
-[Django-admin-env-notice](https://pypi.org/project/django-admin-env-notice/)  
-
-[Django-Hijack](https://pypi.org/project/django-hijack/) | [Read the Docs](https://django-hijack.readthedocs.io/en/stable/)
+### Mapping/Charting Tools
 
 [Folium](https://pypi.org/project/folium/) | [Folium Docs](https://python-visualization.github.io/folium/)
 
 [Geopy](https://pypi.org/project/geopy/)
 
-[HTMX](https://htmx.org/docs/) | [django-htmx](https://pypi.org/project/django-htmx/) | [Read the Docs - django htmx](https://django-htmx.readthedocs.io/en/latest/)
+### Misc. Tools
+
+[Django-Seed](https://pypi.org/project/django-seed/)  
+[Faker](https://pypi.org/project/Faker/)
+
+
+
+
+
+
+
+
+
+
+
+
+
