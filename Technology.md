@@ -29,4 +29,6 @@
 
 [Folium](https://pypi.org/project/folium/) | [Folium Docs](https://python-visualization.github.io/folium/)
 
+[Geopy](https://pypi.org/project/geopy/)
+
 [HTMX](https://htmx.org/docs/) | [django-htmx](https://pypi.org/project/django-htmx/) | [Read the Docs - django htmx](https://django-htmx.readthedocs.io/en/latest/)
