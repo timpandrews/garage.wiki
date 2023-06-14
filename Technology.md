@@ -12,7 +12,7 @@
 
 [Django-admin-env-notice](https://pypi.org/project/django-admin-env-notice/)
 
-[Django-admin-env-notice](https://pypi.org/project/django-admin-env-notice/)  
+[Django-Auto-Logout](https://pypi.org/project/django-auto-logout/) | [github](https://github.com/bugov/django-auto-logout)
 
 ### UI/UX/Frontend Tools
 
@@ -23,8 +23,6 @@
 [Django CKEditor](https://django-ckeditor.readthedocs.io/en/latest/#)
 
 [CKeditor](https://ckeditor.com/docs/)
-
-[Django-Auto-Logout](https://pypi.org/project/django-auto-logout/) | [github](https://github.com/bugov/django-auto-logout)
 
 [HTMX](https://htmx.org/docs/) | [django-htmx](https://pypi.org/project/django-htmx/) | [Read the Docs - django htmx](https://django-htmx.readthedocs.io/en/latest/)
 
