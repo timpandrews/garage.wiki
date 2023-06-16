@@ -20,7 +20,7 @@
 
 **How Tos**
 
-  [Publishing to Production](https://github.com/timpandrews/garage/wiki/pub_prod)
+  [Publishing to Production](https://github.com/timpandrews/garage/wiki/Publishing-to-Production)
 
   [Seed Data](https://github.com/timpandrews/garage/wiki/seed_data)
 
