@@ -20,6 +20,8 @@
 
 **How Tos**
 
+  [Publishing to Production](https://github.com/timpandrews/garage/wiki/pub_prod)
+
   [Seed Data](https://github.com/timpandrews/garage/wiki/seed_data)
 
 ***
