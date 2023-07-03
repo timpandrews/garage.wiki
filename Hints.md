@@ -53,4 +53,4 @@
 
 **Cycling Related**
 
-  [Calculating Weighed Power (answer based on ChatGPT]()
+  [Calculating Weighted Power Average (answer based on ChatGPT)](https://github.com/timpandrews/garage/wiki/Calculate-Weighted-Power-Average)
