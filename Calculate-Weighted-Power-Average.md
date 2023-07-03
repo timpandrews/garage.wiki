@@ -20,8 +20,8 @@ Mathematically, the formula for calculating WAP can be expressed as:
 
 Where:
 
-**_Σ_** represents summation (adding up values)
-**_Average Power_** is the average power output for each interval
-**_Weight_** is the weight assigned to each interval
+**_Σ_** represents summation (adding up values)  
+**_Average Power_** is the average power output for each interval  
+**_Weight_** is the weight assigned to each interval  
 
 By calculating the weighted average power, cyclists can get a better understanding of their efforts during a ride, especially when analyzing interval training or races with varying intensities. It helps to provide a more accurate representation of the physiological demands placed on the cyclist.
