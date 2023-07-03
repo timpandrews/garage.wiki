@@ -50,3 +50,7 @@
   [Git Repo](https://github.com/bunburya/fitness_tracker_data_parsing)
 
   [Fit File Tools](https://www.fitfiletools.com/#/top)
+
+**Cycling Related**
+
+  [Calculating Weighed Power (answer based on ChatGPT]()
