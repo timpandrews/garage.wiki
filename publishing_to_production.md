@@ -24,7 +24,7 @@
    `$ python manage.py makemigrations`  
    `$ python manage.py migrate`  
 
-   _Review .env & .env_template Files_
+   _Review .env & .env_template Files_  
    `$ cd core`  
    `$ sudo micro.env`  
 
