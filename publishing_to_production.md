@@ -17,7 +17,7 @@
    `$ git status`   
 
    _Update Requirements_  
-   * ?? virtual env on production server??
+   ?? virtual env on production server??  
    `$ pip install -r requirements.txt`
 
    _DB Migrations_  
