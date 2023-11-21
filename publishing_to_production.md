@@ -26,7 +26,7 @@
 
    _Review .env & .env_template Files_
    `$ cd core`  
-   `$ sudo nano .env`  
+   `$ sudo micro.env`  
 
 
 1. Rename the prod branch to prod_MMDDYYYY when completed
