@@ -1,25 +1,29 @@
 # General Steps for Publishing To Production
 1. Prepare main branch, merge all feature branches into main.  Do any cleanup or testing you need before merging main into prod
 1. Testing of main branch ????
-1. Push main branch to prod branch
-    - create pull request: base:prod < compare:main
+1. Create New Branch called prod.  Check to make sure there are no existing branches named prod.  If so rename.  See Step 5
 1. Pull prod branch onto production server
 
    _from production server command line_
 
-   **Git**    
+   `$ cd ~/apps/garage`  
+   `$ git status`
+
+   _Git_    
    `$ git checkout Prod`  
    `$ git pull`  
    `$ git status`   
 
-   **Update Requirements**  
+   _Update Requirements_  
    `$ pip install -r requirements.txt`
 
-   **DB Migrations**  
+   _DB Migrations_  
    `$ python manage.py makemigrations`  
    `$ python manage.py migrate`  
 
-   **Review .env & .env_template Files**  
+   _Review .env & .env_template Files_
    `$ cd core`  
    `$ sudo nano .env`  
 
+
+1. Rename the prod branch to prod_MMDDYYYY when completed
