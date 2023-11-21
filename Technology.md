@@ -14,6 +14,8 @@
 
 [Django-Auto-Logout](https://pypi.org/project/django-auto-logout/) | [github](https://github.com/bugov/django-auto-logout)
 
+[django-import-export](https://pypi.org/project/django-import-export/) | [Read the Docs](https://django-import-export.readthedocs.io/en/stable/)
+
 ### UI/UX/Frontend Tools
 
 [Django-Bootstrap-v5](https://django-bootstrap-v5.readthedocs.io/en/latest/index.html)
