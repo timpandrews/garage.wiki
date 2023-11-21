@@ -28,5 +28,9 @@
    `$ cd core`  
    `$ sudo micro.env`  
 
+   _Restart Server_  
+   `$ sudo systemctl restart nginx`  
+   `$ sudo systemctl restart gunicorn`
+
 
 1. Rename the prod branch to prod_MMDDYYYY when completed
