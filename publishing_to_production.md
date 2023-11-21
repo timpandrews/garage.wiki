@@ -12,6 +12,8 @@
    _Git_    
    `$ git checkout Prod`  
    `$ git pull`  
+        * if you get errors, you should _**probably**_ use the rebase option (`$ git config pull.rebase true` and 
+        then run `$ git pull` again)  
    `$ git status`   
 
    _Update Requirements_  
